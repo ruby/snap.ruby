@@ -12,7 +12,7 @@ on:
 
 env:
   # ABI series that also owns the default (trackless) latest channel.
-  LATEST_STABLE_TRACK: '4.0'
+  LATEST_STABLE_TRACK: '4.1'
 
 jobs:
   build:
